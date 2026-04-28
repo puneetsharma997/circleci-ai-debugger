@@ -6,7 +6,7 @@ import { SYSTEM_PROMPT } from "../constant.js";
 
 dotenv.config();
 
-// Function to call Groq model using OpenAI-compatible format
+// Function to call AI API for log analysis (use OpenAI's Chat Completions API)
 export async function analyzeLogs(logText) {
   try {
     // Prepare messages for chat model
